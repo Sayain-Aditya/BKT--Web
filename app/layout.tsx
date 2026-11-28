@@ -37,7 +37,16 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdGraph([organizationSchema(), websiteSchema()])) }} /><TyreMotion /><ScrollAnimations />{children}</body>
+      <head>
+        {/* Blocks paint until JS runs — prevents page flash before loader */}
+        <script dangerouslySetInnerHTML={{ __html: `document.body&&(document.body.style.visibility='hidden')` }} />
+      </head>
+      <body>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdGraph([organizationSchema(), websiteSchema()])) }} />
+        <TyreMotion />
+        <ScrollAnimations />
+        {children}
+      </body>
     </html>
   );
 }

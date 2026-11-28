@@ -1,3 +1,9 @@
 export default function Loading() {
-  return null;
+  return (
+    <div className="route-loader" aria-label="Loading page">
+      <div className="route-loader-spinner">
+        <span />
+      </div>
+    </div>
+  );
 }

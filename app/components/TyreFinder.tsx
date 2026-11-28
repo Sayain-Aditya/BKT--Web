@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { bktProducts, type BktProduct } from "../../lib/data";
 
-const whatsappNumber = "9194702099";
+const whatsappNumber = "919194702428";
 const applications = ["Construction", "Mining & Quarry", "Earthmoving", "Infrastructure", "Industrial"];
 
 function matchesApplication(product: BktProduct, selected: string) {

@@ -5,7 +5,9 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { BktProduct } from "../../lib/data";
 
-const whatsappNumber = "9194702099";
+import { whatsapp } from "../../lib/data";
+
+const whatsappNumber = whatsapp.replace("https://wa.me/", "");
 
 
 export default function CatalogueClient({ products }: { products: BktProduct[] }) {
