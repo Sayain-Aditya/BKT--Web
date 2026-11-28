@@ -37,11 +37,9 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head>
-        {/* Blocks paint until JS runs — prevents page flash before loader */}
-        <script dangerouslySetInnerHTML={{ __html: `document.body&&(document.body.style.visibility='hidden')` }} />
-      </head>
       <body>
+        {/* Inline style hides body before first paint — TyreMotion reveals it on mount */}
+        <style dangerouslySetInnerHTML={{ __html: `body{visibility:hidden}` }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdGraph([organizationSchema(), websiteSchema()])) }} />
         <TyreMotion />
         <ScrollAnimations />

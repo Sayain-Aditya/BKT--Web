@@ -1268,7 +1268,6 @@ button, a, input, select { -webkit-tap-highlight-color: transparent; }
 
 /* Loading screen */
 .loader-wrap { position:fixed; inset:0; z-index:9999; background:#0a0e0c; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:36px; animation:loader-exit .45s ease 2.4s forwards; overflow:hidden; }
-body:has([aria-label="Loading"]) { overflow:hidden; }
 .loader-grid { position:absolute; inset:0; opacity:.1; background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px); background-size:48px 48px; pointer-events:none; }
 .loader-brand { position:absolute; top:32px; left:50%; transform:translateX(-50%); display:flex; align-items:center; gap:14px; white-space:nowrap; opacity:0; animation:loader-in .5s ease .1s forwards; }
 .loader-logo-mks { height:34px; width:auto; object-fit:contain; background:#fff; padding:3px 6px; }

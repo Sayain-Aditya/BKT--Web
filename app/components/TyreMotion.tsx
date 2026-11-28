@@ -6,15 +6,18 @@ export default function TyreMotion() {
   const [phase, setPhase] = useState<"hidden" | "visible" | "done">("hidden");
 
   useEffect(() => {
-    // Safety fallback — always restore visibility within 3s even if something fails
+    // Reveal body — was hidden by inline <style> in layout
+    document.body.style.visibility = "visible";
+    setPhase("visible");
+    const timer = window.setTimeout(() => setPhase("done"), 2400);
+    // Hard fallback: always restore visibility after 3s no matter what
     const fallback = window.setTimeout(() => {
       document.body.style.visibility = "visible";
     }, 3000);
-    document.body.style.visibility = "visible";
-    clearTimeout(fallback);
-    setPhase("visible");
-    const timer = window.setTimeout(() => setPhase("done"), 2400);
-    return () => window.clearTimeout(timer);
+    return () => {
+      window.clearTimeout(timer);
+      window.clearTimeout(fallback);
+    };
   }, []);
 
   if (phase !== "visible") return null;
