@@ -6,8 +6,7 @@ import { buildMetadata } from "../../lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Tyre Price & Availability Enquiry | MKS Concord LLP",
   description: "Enquire about tyre prices, availability and BKT OTR tyre options from MKS Concord LLP. Share the tyre size, equipment, application, quantity and location for a quotation.",
-  path: "/request-quote",
-  keywords: ["tyre price enquiry", "tyre quotation Uttar Pradesh", "tyre availability", "OTR tyre quote", "BKT tyre enquiry", "BKT OTR tyre quotation"]
+  path: "/request-quote"
 });
 
 export default async function RequestQuotePage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {

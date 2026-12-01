@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const item = getApplication(slug);
   if (!item) return { title: "BKT OTR Application | MKS Concord LLP" };
-  return buildMetadata({ title: item.title, description: `${item.description} MKS Concord LLP supplies BKT OTR tyres across Uttar Pradesh.`, path: `/otr-tyres/${item.slug}`, keywords: item.keywords });
+  return buildMetadata({ title: item.title, description: `${item.description} MKS Concord LLP supplies BKT OTR tyres across Uttar Pradesh.`, path: `/otr-tyres/${item.slug}` });
 }
 
 export default async function ApplicationPage({ params }: { params: Promise<{ slug: string }> }) {

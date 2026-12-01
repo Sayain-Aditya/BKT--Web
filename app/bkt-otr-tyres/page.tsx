@@ -7,8 +7,7 @@ import { buildMetadata, absoluteUrl, breadcrumbSchema, jsonLdGraph } from "../..
 export const metadata = buildMetadata({
   title: "OTR Tyres & BKT Tyres in Uttar Pradesh | MKS Concord LLP",
   description: "Explore OTR tyres and BKT tyres by size, model and application. MKS Concord LLP supplies off-the-road tyres for construction, mining, earthmoving and industrial equipment across Uttar Pradesh. Ask for availability and a quotation.",
-  path: "/bkt-otr-tyres",
-  keywords: ["OTR tyres", "tyres Uttar Pradesh", "tyres Gorakhpur", "tyre supplier Uttar Pradesh", "BKT tyres", "BKT OTR tyre range", "BKT OTR tyres Uttar Pradesh", "construction equipment tyres", "construction OTR tyres", "mining OTR tyres", "earthmoving tyres", "industrial tyres"]
+  path: "/bkt-otr-tyres"
 });
 
 export default function OtrRangePage() {

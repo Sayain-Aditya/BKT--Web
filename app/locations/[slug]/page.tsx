@@ -9,8 +9,8 @@ export function generateStaticParams() { return locations.map((location) => ({ s
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const location = getLocation(slug);
-  if (!location) return { title: "Location | MKS Concord LLP" };
-  return buildMetadata({ title: `${location.name}, Uttar Pradesh | MKS Concord LLP`, description: location.description, path: `/locations/${location.slug}`, keywords: location.keywords });
+  if (!location) return { title: "Location" };
+  return buildMetadata({ title: `${location.name}, Uttar Pradesh`, description: location.description, path: `/locations/${location.slug}` });
 }
 
 export default async function LocationPage({ params }: { params: Promise<{ slug: string }> }) {

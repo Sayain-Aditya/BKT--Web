@@ -6,8 +6,7 @@ import { buildMetadata, breadcrumbSchema, jsonLdGraph, absoluteUrl, organization
 export const metadata = buildMetadata({
   title: "BKT OTR Tyre Supply Locations in Uttar Pradesh",
   description: "Contact MKS Concord LLP for BKT OTR tyres and heavy-duty construction, mining and industrial equipment tyre enquiries across Uttar Pradesh. View our listed locations and request availability.",
-  path: "/locations",
-  keywords: ["tyre supplier Uttar Pradesh", "tyres Gorakhpur", "OTR tyres Uttar Pradesh", "MKS Concord LLP locations", "BKT OTR tyres Uttar Pradesh", "BKT tyres Gorakhpur", "BKT tyres Ayodhya", "BKT tyres Anpara", "BKT tyres Varanasi"]
+  path: "/locations"
 });
 
 export default function LocationsPage() {
