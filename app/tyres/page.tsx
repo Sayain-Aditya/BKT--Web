@@ -4,7 +4,7 @@ import { applicationLandings } from "../../lib/applications";
 import { absoluteUrl, breadcrumbSchema, buildMetadata, jsonLdGraph, organizationSchema } from "../../lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Tyres in Uttar Pradesh | Heavy-Duty & OTR Tyres",
+  title: "Heavy-Duty & OTR Tyres in Uttar Pradesh",
   description: "Looking for tyres in Uttar Pradesh? MKS Concord LLP supplies BKT OTR tyres for construction, mining, earthmoving, roadwork and industrial equipment. Browse tyre applications or request availability and a quotation.",
   path: "/tyres",
   keywords: ["tyres", "tyres Uttar Pradesh", "tyre supplier Uttar Pradesh", "tyres Gorakhpur", "heavy-duty tyres", "OTR tyres", "off-the-road tyres", "construction equipment tyres", "mining tyres", "earthmoving tyres", "industrial tyres", "BKT tyres"]

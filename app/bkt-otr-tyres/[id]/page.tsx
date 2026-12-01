@@ -13,8 +13,8 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const product = bktProducts.find((item) => item.id === id);
-  if (!product) return { title: "BKT OTR Tyre | MKS Concord LLP" };
-  return buildMetadata({ title: `${product.name} | BKT OTR Tyres | MKS Concord LLP`, description: `${product.name} — ${product.size}. BKT OTR tyre for ${product.application.toLowerCase()}. Contact MKS Concord LLP for availability and quotation across Uttar Pradesh.`, path: `/bkt-otr-tyres/${product.id}`, keywords: [product.name, product.size, "BKT OTR tyres", product.application, product.machinery] });
+  if (!product) return { title: "BKT OTR Tyre" };
+  return buildMetadata({ title: `${product.name} | BKT OTR Tyre`, description: `${product.name} in ${product.size} for ${product.machinery.toLowerCase()}. Ask MKS Concord LLP about availability and quotations across Uttar Pradesh.`, path: `/bkt-otr-tyres/${product.id}` });
 }
 
 export default async function ProductPage({ params }: { params: Promise<{ id: string }> }) {
@@ -73,7 +73,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
       <div className="detail-copy">
         <p className="product-label">BKT OTR TYRE</p>
         <div className="detail-model">{product.name.replace(`${product.size} `, "")}</div>
-        <h1>{product.size}</h1>
+        <h1>{product.name}</h1>
         <p className="detail-lead">A BKT OTR tyre option for <strong>{product.application.toLowerCase()}</strong>. Confirm the tyre against your machine, operating conditions and requirement with our team.</p>
 
         <div className="detail-highlights">

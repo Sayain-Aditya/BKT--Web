@@ -60,7 +60,7 @@ export default function Home() {
               <span>BKT OTR TYRES</span>
             </div>
             <p className="hero-v2-kicker">BKT OFF-THE-ROAD TYRES • UTTAR PRADESH</p>
-            <h1>Tyres for demanding<br /><em>heavy-duty work.</em></h1>
+            <h1>BKT OTR tyres for<br /><em>Uttar Pradesh.</em></h1>
             <p className="hero-v2-lead">Looking for tyres in Uttar Pradesh? MKS Concord LLP supplies BKT Off-The-Road (OTR) tyres for construction, mining, earthmoving, road construction, infrastructure and industrial equipment. Explore tyre sizes and applications or ask our team about availability and quotations.</p>
             <div className="hero-v2-company"><strong>M/S Madhwendra Kumar Singh</strong><span>Authorized BKT OTR Distributor • Operated by MKS Concord LLP</span></div>
             <div className="hero-actions">

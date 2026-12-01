@@ -5,7 +5,7 @@ export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://bkt-web.verc
 export const siteName = "MKS Concord LLP";
 export const distributorName = "M/S Madhwendra Kumar Singh";
 export const siteDescription =
-  "Looking for tyres in Uttar Pradesh? M/S Madhwendra Kumar Singh, operated by MKS Concord LLP, supplies BKT OTR tyres for construction, mining, earthmoving, roadwork and industrial equipment. Explore tyre sizes and applications or request availability and a quotation.";
+  "BKT OTR tyres for construction, mining and earthmoving equipment across Uttar Pradesh. Explore sizes or request availability and a quotation from MKS Concord LLP.";
 
 export const defaultOgImage = "/images/bkt-logo.png";
 
@@ -17,14 +17,12 @@ export function buildMetadata({
   title,
   description,
   path = "/",
-  keywords,
   type = "website",
   image = defaultOgImage
 }: {
   title: string;
   description: string;
   path?: string;
-  keywords?: string[];
   type?: "website" | "article";
   image?: string;
 }): Metadata {
@@ -33,7 +31,6 @@ export function buildMetadata({
   return {
     title,
     description,
-    keywords,
     alternates: { canonical: url },
     robots: { index: true, follow: true },
     openGraph: {
@@ -88,12 +85,12 @@ export function localBusinessSchema(location = locations[0]) {
     url: absoluteUrl(`/locations/${location.slug}`),
     telephone: ["+91 9194702099", "+91 7704866437"],
     email: "madhwendra.bkt@gmail.com",
-    address: {
+    ...(location.address ? { address: {
       "@type": "PostalAddress",
       streetAddress: location.address,
       addressRegion: "Uttar Pradesh",
       addressCountry: "IN"
-    },
+    } } : {}),
     areaServed: { "@type": "State", name: "Uttar Pradesh" },
     parentOrganization: { "@id": `${siteUrl}/#organization` }
   };

@@ -4,7 +4,7 @@ import { locations } from "../../lib/locations";
 import { buildMetadata, breadcrumbSchema, jsonLdGraph, absoluteUrl, organizationSchema } from "../../lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Tyre Supplier Locations in Uttar Pradesh | MKS Concord LLP",
+  title: "BKT OTR Tyre Supply Locations in Uttar Pradesh",
   description: "Contact MKS Concord LLP for BKT OTR tyres and heavy-duty construction, mining and industrial equipment tyre enquiries across Uttar Pradesh. View our listed locations and request availability.",
   path: "/locations",
   keywords: ["tyre supplier Uttar Pradesh", "tyres Gorakhpur", "OTR tyres Uttar Pradesh", "MKS Concord LLP locations", "BKT OTR tyres Uttar Pradesh", "BKT tyres Gorakhpur", "BKT tyres Ayodhya", "BKT tyres Anpara", "BKT tyres Varanasi"]
@@ -25,7 +25,7 @@ export default function LocationsPage() {
         <div>
           <p className="mks-section-kicker">MKS CONCORD LLP / LOCATIONS</p>
           <h1>Local support for heavy-duty work across Uttar Pradesh.</h1>
-          <p>Our locations help customers connect with MKS Concord LLP for BKT OTR tyres, construction-equipment requirements, spare parts and service support.</p>
+          <p>Contact MKS Concord LLP about BKT OTR tyres and construction-equipment requirements across Uttar Pradesh. Gorakhpur is our head office; other listed areas are served by enquiry.</p>
           <div className="catalog-tools"><span>Gorakhpur Head Office</span><span>Ayodhya</span><span>Anpara</span><span>Varanasi</span></div>
         </div>
         <div className="locations-hero-card"><span>UP</span><strong>4 locations</strong><p>Customer coordination across construction, mining, earthmoving and infrastructure applications.</p></div>
@@ -40,7 +40,7 @@ export default function LocationsPage() {
             <div className="location-card-top"><span>0{index + 1}</span><b>{location.type}</b></div>
             <h3>{location.name}</h3>
             <p>{location.shortDescription}</p>
-            <address>{location.address}</address>
+            {location.address && <address>{location.address}</address>}
             <div className="location-card-actions"><Link className="mks-button mks-button-primary" href={`/locations/${location.slug}`}>Explore location →</Link><Link className="text-link" href="/request-quote">Request a quote</Link></div>
           </article>)}
         </div>

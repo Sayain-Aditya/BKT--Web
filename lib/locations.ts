@@ -3,7 +3,7 @@ export type Location = {
   name: string;
   region: string;
   type: string;
-  address: string;
+  address?: string;
   shortDescription: string;
   description: string;
   keywords: string[];
@@ -44,8 +44,7 @@ export const locations: Location[] = [
     slug: "varanasi",
     name: "Varanasi",
     region: "Uttar Pradesh",
-    type: "Office / Service Location",
-    address: "Feel Dance Center, Hemkunt Dharamkanta, Janaura Rd, Durgapuri Colony, Karaundia, Faizabad, Uttar Pradesh 224001",
+    type: "Service Area",
     shortDescription: "Customer coordination for BKT OTR tyre and construction-equipment requirements in the Varanasi area.",
     description: "MKS Concord LLP supports customers in the Varanasi area with BKT OTR tyre enquiries and construction-equipment related requirements.",
     keywords: ["BKT OTR tyres Varanasi", "OTR tyres Varanasi", "construction equipment Varanasi"]
